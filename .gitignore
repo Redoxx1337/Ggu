@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+offers.db
+offers.db-wal
+offers.db-shm
+bot.log
+.env
+data/
